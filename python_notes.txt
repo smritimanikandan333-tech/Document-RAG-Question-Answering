@@ -1,0 +1,15 @@
+
+Python is a high-level programming language.
+
+Python is widely used in Artificial Intelligence,
+Machine Learning, Data Science and Automation.
+
+Python supports different libraries such as
+NumPy, Pandas, Matplotlib and Scikit-learn.
+
+NumPy is used for numerical computing.
+Pandas is used for data manipulation and analysis.
+Matplotlib is used for data visualization.
+Scikit-learn is used for machine learning.
+
+Python was created by Guido van Rossum.
